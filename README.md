@@ -2,6 +2,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.41260-b31b1b.svg)](https://arxiv.org/abs/2611.41260)
 [![Dataset on HF](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-potion--ae%2FCARB-yellow)](https://huggingface.co/datasets/potion-ae/CARB)
+[![Code license: MIT](https://img.shields.io/badge/code%20license-MIT-blue.svg)](LICENSE)
 [![Data license: CC BY-NC 4.0](https://img.shields.io/badge/data%20license-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 **Accepted at IEEE SLT 2026.**
@@ -138,4 +139,5 @@ Until the SLT 2026 proceedings are published, please cite the arXiv version:
 
 ## License
 
-The CARB dataset is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- **Code** in this repository is released under the [MIT License](LICENSE).
+- **The CARB dataset** (audio, transcripts and metadata on [Hugging Face](https://huggingface.co/datasets/potion-ae/CARB)) is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) and may be used for non-commercial research only.
