@@ -1,0 +1,13 @@
+# evaluation, plotting and data export
+jiwer>=4.0.0
+words2num2
+matplotlib>=3.7
+datasets
+
+# inference (GPU): see scripts/inference.sh
+# nemo_toolkit[asr]
+# torch
+# transformers
+# librosa
+# soundfile
+# openai-whisper

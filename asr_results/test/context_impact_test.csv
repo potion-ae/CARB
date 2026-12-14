@@ -1,0 +1,6 @@
+model,split,n,n_own,n_fallback,wer_baseline,cer_baseline,wer_context,cer_context,wer_delta,cer_delta
+nvidia_parakeet_ctc_1.1b,test,21756,444,21312,0.2142,0.1157,0.3995,0.3388,0.1853,0.2231
+nvidia_parakeet_rnnt_1.1b,test,21756,444,21312,0.163,0.0873,0.0893,0.0406,-0.0736,-0.0467
+nvidia_parakeet_tdt_0.6b,test,21756,444,21312,0.1308,0.0571,0.099,0.0446,-0.0318,-0.0125
+nvidia_parakeet_tdt_1.1b,test,21756,444,21312,0.1519,0.0749,0.0854,0.037,-0.0665,-0.0379
+whisper,test,21756,444,21312,0.1379,0.0677,0.1447,0.0934,0.0068,0.0256

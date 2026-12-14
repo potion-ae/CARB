@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+*.tmp
+*.swp
+.env
+.venv
+env/
+venv/
+build/
+dist/
+pip-wheel-metadata/
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+# Ignore notebook checkpoints
+*.ipynb_checkpoints/
+
+# DS_Store
+*.DS_Store
+
+data/
+tmp/
